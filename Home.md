@@ -7,34 +7,12 @@ Welcome to the ClaudeLoop documentation wiki! This comprehensive guide will help
 ### Getting Started
 - **[Installation](Installation)** - Complete setup guide for all platforms
 - **[Quick Start](Quick-Start)** - Get up and running in 5 minutes
-- **[First Steps](First-Steps)** - Your first ClaudeLoop workflow
 
-### Core Features
-- **[Queue Management](Queue-Management)** - Managing your task queue
-- **[Auto Resume](Auto-Resume)** - Understanding automatic resumption
-- **[Message Processing](Message-Processing)** - How messages are processed
-- **[Workspace Integration](Workspace-Integration)** - Per-workspace functionality
-
-### Configuration
+### Configuration & Setup
 - **[Configuration](Configuration)** - Complete settings reference
-- **[Advanced Configuration](Advanced-Configuration)** - Power user settings
-- **[Environment Variables](Environment-Variables)** - Environment-based configuration
 
-### Troubleshooting
+### Help & Support
 - **[Troubleshooting](Troubleshooting)** - Common issues and solutions
-- **[FAQ](FAQ)** - Frequently asked questions
-- **[Known Issues](Known-Issues)** - Current limitations and workarounds
-
-### Advanced Topics
-- **[API Reference](API-Reference)** - Extension API documentation
-- **[Architecture](Architecture)** - Technical architecture overview
-- **[Development](Development)** - Contributing and development guide
-- **[Security](Security)** - Security considerations and best practices
-
-### Use Cases & Examples
-- **[Use Cases](Use-Cases)** - Real-world scenarios and examples
-- **[Tutorials](Tutorials)** - Step-by-step guides
-- **[Best Practices](Best-Practices)** - Recommended workflows
 
 ## 🚀 What is ClaudeLoop?
 
@@ -67,14 +45,11 @@ This powerful VS Code extension automates Claude Code task management through in
 - **[Get started quickly](Quick-Start)** → Follow our 5-minute setup guide
 - **[Understand the configuration](Configuration)** → Complete settings reference
 - **[Solve a problem](Troubleshooting)** → Troubleshooting guide
-- **[See real examples](Use-Cases)** → Use cases and tutorials
-- **[Contribute to the project](Development)** → Development guide
+- **[Install the extension](Installation)** → Complete installation guide
 
-### Platform-Specific Guides
+### Platform-Specific Setup
 
-- **[Windows Setup](Installation#windows)** - Windows-specific installation
-- **[macOS Setup](Installation#macos)** - macOS-specific installation  
-- **[Linux Setup](Installation#linux)** - Linux-specific installation
+- **[Installation Guide](Installation)** - Covers Windows, macOS, and Linux setup
 
 ## 🔧 Latest Updates
 
@@ -96,10 +71,9 @@ This powerful VS Code extension automates Claude Code task management through in
 
 Need help? Check out:
 
-1. **[FAQ](FAQ)** for common questions
-2. **[Troubleshooting](Troubleshooting)** for technical issues
-3. **[Discussions](https://github.com/benbasha/claudeloop/discussions)** for community support
-4. **[Issues](https://github.com/benbasha/claudeloop/issues)** for bug reports
+1. **[Troubleshooting](Troubleshooting)** for technical issues
+2. **[Discussions](https://github.com/benbasha/claudeloop/discussions)** for community support
+3. **[Issues](https://github.com/benbasha/claudeloop/issues)** for bug reports
 
 ---
 

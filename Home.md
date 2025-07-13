@@ -38,14 +38,19 @@ Welcome to the ClaudeLoop documentation wiki! This comprehensive guide will help
 
 ## 🚀 What is ClaudeLoop?
 
-ClaudeLoop is a powerful VS Code extension that automates Claude Code task management through intelligent queue processing and auto-resume functionality. It's designed for developers who need to process large volumes of tasks efficiently.
+**ClaudeLoop lets you run Claude Code while you sleep, eat, or play with your kids.** Set up your tasks, hit start, and come back to completed work.
+
+This powerful VS Code extension automates Claude Code task management through intelligent queue processing and auto-resume functionality. It's designed for developers who want to maximize their productivity without being glued to their computer.
+
+> 💤 **"Queue up 100 tasks Friday evening, wake up Monday with everything done"**
 
 ### Key Benefits
 
-- **Automation**: Process tasks without manual intervention
-- **Scalability**: Handle hundreds of tasks in a single session
-- **Reliability**: Automatic recovery from errors and limits
-- **Flexibility**: Configurable for different workflows and environments
+- **24/7 Automation**: Process tasks without any manual intervention - works overnight and weekends
+- **Family-Friendly**: Spend time with loved ones while your code gets refactored
+- **Massive Scalability**: Handle hundreds of tasks in a single session
+- **Smart Recovery**: Automatic recovery from errors and Claude usage limits
+- **Life Balance**: Get more done while actually working less
 
 ### Core Components
 

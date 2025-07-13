@@ -1,6 +1,14 @@
 # Quick Start Guide
 
-Get up and running with ClaudeLoop in under 5 minutes! This guide will walk you through your first automated Claude Code workflow.
+Get up and running with ClaudeLoop in under 5 minutes! This guide will walk you through setting up your first "set it and forget it" automated Claude Code workflow.
+
+## 💤 The ClaudeLoop Promise
+
+**Work smarter, not harder.** ClaudeLoop is designed to let you:
+- ✅ Queue up tasks Friday evening, enjoy your weekend, return Monday to completed work
+- ✅ Start a large refactoring before dinner, come back to a transformed codebase
+- ✅ Begin code generation while kids are awake, finish playing with everything done
+- ✅ Sleep peacefully while ClaudeLoop handles hundreds of tasks automatically
 
 ## Before You Begin
 
@@ -64,38 +72,36 @@ If you see red errors, check the [Troubleshooting Guide](Troubleshooting).
 
 ## Example Workflows
 
-### Workflow 1: Code Analysis
-Perfect for understanding a new codebase:
+### Workflow 1: "Friday Evening → Monday Morning" Setup
+Perfect for weekend productivity:
 
 ```
-Message 1: "Analyze the package.json file and summarize the project dependencies and scripts."
-
-Message 2: "Look at the src/ directory structure and explain the main components."
-
-Message 3: "Review the README.md and identify any missing documentation."
+Message 1-50: "Convert each .js file in /src/components/ to TypeScript with proper interfaces"
+Message 51-75: "Add comprehensive JSDoc comments to all converted TypeScript files" 
+Message 76-100: "Generate unit tests for each converted component using Jest"
 ```
+**Result**: Start your weekend with a JavaScript codebase, return Monday to a fully-typed, documented, and tested TypeScript project.
 
-### Workflow 2: Code Generation
-Great for repetitive tasks:
-
-```
-Message 1: "Create a TypeScript interface for a User object with id, name, email, and createdAt fields."
-
-Message 2: "Generate a React component that uses the User interface to display user information."
-
-Message 3: "Create unit tests for the User component using Jest."
-```
-
-### Workflow 3: Refactoring
-Ideal for code improvements:
+### Workflow 2: "Dinner Time Processing"
+Great for family time:
 
 ```
-Message 1: "Review all .js files in the src/ directory and identify opportunities to convert to TypeScript."
-
-Message 2: "Convert the utils/helpers.js file to TypeScript with proper type definitions."
-
-Message 3: "Update import statements in files that use the converted helpers."
+Message 1-25: "Refactor all class components in /src/ to functional components with hooks"
+Message 26-50: "Add error boundaries to all converted functional components"
+Message 51-60: "Generate comprehensive PropTypes documentation for each component"
 ```
+**Result**: Start cooking dinner with legacy code, eat with family, return to modern React codebase.
+
+### Workflow 3: "Overnight Code Generation"
+Ideal for large-scale generation:
+
+```
+Message 1-30: "Generate CRUD operations for each model in /models/ directory"
+Message 31-60: "Create corresponding API endpoints for each CRUD operation"
+Message 61-90: "Generate comprehensive integration tests for all API endpoints"
+Message 91-100: "Create detailed API documentation with examples for each endpoint"
+```
+**Result**: Go to sleep with basic models, wake up to a complete API with tests and documentation.
 
 ## Understanding the Interface
 

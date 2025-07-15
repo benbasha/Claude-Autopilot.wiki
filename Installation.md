@@ -1,10 +1,10 @@
 # Installation Guide
 
-This guide will walk you through installing ClaudeLoop on any platform.
+This guide will walk you through installing Claude Autopilot on any platform.
 
 ## Prerequisites
 
-Before installing ClaudeLoop, ensure you have the following:
+Before installing Claude Autopilot, ensure you have the following:
 
 ### Required Dependencies
 
@@ -28,14 +28,14 @@ Before installing ClaudeLoop, ensure you have the following:
 
 1. Open VS Code
 2. Go to Extensions (`Ctrl+Shift+X` / `Cmd+Shift+X`)
-3. Search for "ClaudeLoop"
+3. Search for "Claude Autopilot"
 4. Click "Install" on the extension by Ben Basha
 5. Reload VS Code if prompted
 
 ### Method 2: Command Line
 
 ```bash
-code --install-extension benbasha.claude-loop
+code --install-extension benbasha.claude-autopilot
 ```
 
 ### Method 3: VSIX File
@@ -125,16 +125,16 @@ claude --version
 
 ### 1. Verify Dependencies
 
-After installation, ClaudeLoop will automatically check for dependencies:
+After installation, Claude Autopilot will automatically check for dependencies:
 
 1. Open VS Code
-2. Run command: `Claude: Start ClaudeLoop`
-3. Check the dependency status in the ClaudeLoop panel
+2. Run command: `Claude: Start Claude Autopilot`
+3. Check the dependency status in the Claude Autopilot panel
 
 ### 2. Configure Settings
 
-Access ClaudeLoop settings:
-- `File → Preferences → Settings → Extensions → ClaudeLoop`
+Access Claude Autopilot settings:
+- `File → Preferences → Settings → Extensions → Claude Autopilot`
 
 Essential settings to review:
 - `claudeLoop.session.skipPermissions`: Enable for automation
@@ -144,7 +144,7 @@ Essential settings to review:
 ### 3. Test Installation
 
 1. Open a workspace in VS Code
-2. Run: `Claude: Start ClaudeLoop`
+2. Run: `Claude: Start Claude Autopilot`
 3. Click "Add Message" and enter a simple test message
 4. Click "Start Processing" to verify everything works
 
@@ -225,14 +225,14 @@ npm install -g vsce
 vsce package
 ```
 
-## Updating ClaudeLoop
+## Updating Claude Autopilot
 
 ### Automatic Updates
 VS Code automatically updates extensions by default.
 
 ### Manual Updates
 1. Go to Extensions in VS Code
-2. Find ClaudeLoop
+2. Find Claude Autopilot
 3. Click "Update" if available
 
 ### Development Updates
@@ -246,12 +246,12 @@ npm run compile
 
 ### From VS Code
 1. Go to Extensions (`Ctrl+Shift+X` / `Cmd+Shift+X`)
-2. Find ClaudeLoop
+2. Find Claude Autopilot
 3. Click "Uninstall"
 
 ### From Command Line
 ```bash
-code --uninstall-extension benbasha.claude-loop
+code --uninstall-extension benbasha.claude-autopilot
 ```
 
 ## Next Steps

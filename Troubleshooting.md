@@ -1,16 +1,16 @@
 # Troubleshooting Guide
 
-This guide covers common issues and their solutions when using ClaudeLoop.
+This guide covers common issues and their solutions when using Claude Autopilot.
 
 ## Quick Diagnostic Checklist
 
 Before diving into specific issues, run through this quick checklist:
 
 1. ✅ **VS Code Version**: Ensure you're running VS Code 1.74.0 or later
-2. ✅ **ClaudeLoop Version**: Check you have the latest version installed
+2. ✅ **Claude Autopilot Version**: Check you have the latest version installed
 3. ✅ **Dependencies**: Verify Claude Code and Python are installed and accessible
-4. ✅ **Permissions**: Check if ClaudeLoop has necessary permissions
-5. ✅ **Configuration**: Review your ClaudeLoop settings for any invalid values
+4. ✅ **Permissions**: Check if Claude Autopilot has necessary permissions
+5. ✅ **Configuration**: Review your Claude Autopilot settings for any invalid values
 
 ## Common Issues
 
@@ -69,7 +69,7 @@ source ~/.bashrc  # or ~/.zshrc
 python --version
 python3 --version
 
-# Check which Python ClaudeLoop is trying to use
+# Check which Python Claude Autopilot is trying to use
 which python   # macOS/Linux
 where python   # Windows
 ```
@@ -108,7 +108,7 @@ sudo dnf install python3 python3-pip  # Fedora
 #### Enable Skip Permissions
 ```json
 {
-  "claudeLoop.session.skipPermissions": true
+  "claudeAutopilot.session.skipPermissions": true
 }
 ```
 
@@ -118,7 +118,7 @@ sudo dnf install python3 python3-pip  # Fedora
 # Fix workspace permissions
 chmod -R 755 /path/to/your/workspace
 
-# Fix ClaudeLoop data directory
+# Fix Claude Autopilot data directory
 chmod -R 755 ~/.vscode/extensions/benbasha.claude-loop-*
 ```
 
@@ -137,14 +137,14 @@ chmod -R 755 ~/.vscode/extensions/benbasha.claude-loop-*
 **Solutions:**
 
 #### Check Claude Process Health
-1. Open ClaudeLoop panel
+1. Open Claude Autopilot panel
 2. Check process status indicator
 3. Look for error messages in output
 
 #### Restart Claude Session
-1. Stop ClaudeLoop: `Claude: Stop ClaudeLoop`
+1. Stop Claude Autopilot: `Claude: Stop Claude Autopilot`
 2. Wait 5 seconds
-3. Start ClaudeLoop: `Claude: Start ClaudeLoop`
+3. Start Claude Autopilot: `Claude: Start Claude Autopilot`
 
 #### Clear Queue State
 ```bash
@@ -172,8 +172,8 @@ rm -rf .vscode/claudeloop-*
 #### Enable Auto-Resume Features
 ```json
 {
-  "claudeLoop.session.autoStart": true,
-  "claudeLoop.queue.autoMaintenance": true
+  "claudeAutopilot.session.autoStart": true,
+  "claudeAutopilot.queue.autoMaintenance": true
 }
 ```
 
@@ -203,22 +203,22 @@ curl -I https://api.anthropic.com
 #### Reduce Queue Size
 ```json
 {
-  "claudeLoop.queue.maxSize": 100,
-  "claudeLoop.queue.maxMessageSize": 25000,
-  "claudeLoop.queue.maxOutputSize": 50000
+  "claudeAutopilot.queue.maxSize": 100,
+  "claudeAutopilot.queue.maxMessageSize": 25000,
+  "claudeAutopilot.queue.maxOutputSize": 50000
 }
 ```
 
 #### Enable Auto Maintenance
 ```json
 {
-  "claudeLoop.queue.autoMaintenance": true,
-  "claudeLoop.queue.retentionHours": 6
+  "claudeAutopilot.queue.autoMaintenance": true,
+  "claudeAutopilot.queue.retentionHours": 6
 }
 ```
 
 #### Clear History
-1. Open ClaudeLoop panel
+1. Open Claude Autopilot panel
 2. Go to History tab
 3. Clear old runs manually
 
@@ -233,12 +233,12 @@ curl -I https://api.anthropic.com
 
 #### Validate Configuration
 1. Open VS Code Settings
-2. Search for "ClaudeLoop"
+2. Search for "Claude Autopilot"
 3. Check for red error indicators
 
 #### Reset Configuration
 ```json
-// Remove all ClaudeLoop settings from settings.json
+// Remove all Claude Autopilot settings from settings.json
 // Let extension use defaults
 ```
 
@@ -246,8 +246,8 @@ curl -I https://api.anthropic.com
 Ensure your `settings.json` has valid JSON syntax:
 ```json
 {
-  "claudeLoop.developmentMode": true,  // ✅ Valid
-  "claudeLoop.queue.maxSize": 500      // ✅ No trailing comma
+  "claudeAutopilot.developmentMode": true,  // ✅ Valid
+  "claudeAutopilot.queue.maxSize": 500      // ✅ No trailing comma
 }
 ```
 
@@ -310,9 +310,9 @@ sudo setenforce 0
 
 ```json
 {
-  "claudeLoop.developmentMode": true,
-  "claudeLoop.logging.enabled": true,
-  "claudeLoop.logging.level": "debug"
+  "claudeAutopilot.developmentMode": true,
+  "claudeAutopilot.logging.enabled": true,
+  "claudeAutopilot.logging.level": "debug"
 }
 ```
 
@@ -321,7 +321,7 @@ sudo setenforce 0
 1. Open Command Palette (`Cmd/Ctrl+Shift+P`)
 2. Run: `Developer: Toggle Developer Tools`
 3. Go to Console tab
-4. Look for ClaudeLoop-related errors
+4. Look for Claude Autopilot-related errors
 
 ### Analyze Log Files
 
@@ -385,13 +385,13 @@ find ~/.vscode/extensions -name "*claude-loop*" -type d
 **Immediate Actions:**
 1. Kill VS Code process
 2. Restart VS Code
-3. Disable ClaudeLoop temporarily
+3. Disable Claude Autopilot temporarily
 
 **Long-term Solutions:**
 1. Reduce queue size limits
 2. Enable auto-maintenance
 3. Monitor system resources
-4. Update VS Code and ClaudeLoop
+4. Update VS Code and Claude Autopilot
 
 ## Error Code Reference
 
@@ -420,7 +420,7 @@ Include the following information:
 **System Information:**
 - OS and version
 - VS Code version
-- ClaudeLoop version
+- Claude Autopilot version
 - Claude Code version
 - Python version
 
@@ -431,7 +431,7 @@ Include the following information:
 - Screenshots or logs
 
 **Configuration:**
-- Relevant ClaudeLoop settings
+- Relevant Claude Autopilot settings
 - Workspace configuration
 - Environment variables
 
@@ -445,9 +445,9 @@ Include the following information:
 
 ### Complete Reset
 
-If ClaudeLoop is completely broken:
+If Claude Autopilot is completely broken:
 
-1. **Stop all ClaudeLoop processes:**
+1. **Stop all Claude Autopilot processes:**
    ```bash
    # Kill any hanging processes
    pkill -f claude

@@ -1,21 +1,21 @@
 # Configuration Guide
 
-ClaudeLoop offers extensive configuration options to customize its behavior for your specific workflow and environment.
+Claude Autopilot offers extensive configuration options to customize its behavior for your specific workflow and environment.
 
 ## Accessing Settings
 
 ### VS Code Settings UI
 1. Open Settings: `File → Preferences → Settings` (`Cmd/Ctrl + ,`)
-2. Search for "ClaudeLoop" or navigate to `Extensions → ClaudeLoop`
+2. Search for "Claude Autopilot" or navigate to `Extensions → Claude Autopilot`
 3. Modify settings using the UI
 
 ### Settings JSON
 Add configuration to your VS Code `settings.json`:
 ```json
 {
-  "claudeLoop.developmentMode": true,
-  "claudeLoop.queue.maxSize": 500,
-  "claudeLoop.session.autoStart": false
+  "claudeAutopilot.developmentMode": true,
+  "claudeAutopilot.queue.maxSize": 500,
+  "claudeAutopilot.session.autoStart": false
 }
 ```
 
@@ -24,7 +24,7 @@ Add configuration to your VS Code `settings.json`:
 ### Development Mode
 ```json
 {
-  "claudeLoop.developmentMode": false
+  "claudeAutopilot.developmentMode": false
 }
 ```
 - **Type**: Boolean
@@ -37,7 +37,7 @@ Add configuration to your VS Code `settings.json`:
 #### Maximum Queue Size
 ```json
 {
-  "claudeLoop.queue.maxSize": 1000
+  "claudeAutopilot.queue.maxSize": 1000
 }
 ```
 - **Type**: Number
@@ -49,7 +49,7 @@ Add configuration to your VS Code `settings.json`:
 #### Maximum Message Size
 ```json
 {
-  "claudeLoop.queue.maxMessageSize": 50000
+  "claudeAutopilot.queue.maxMessageSize": 50000
 }
 ```
 - **Type**: Number
@@ -61,7 +61,7 @@ Add configuration to your VS Code `settings.json`:
 #### Maximum Output Size
 ```json
 {
-  "claudeLoop.queue.maxOutputSize": 100000
+  "claudeAutopilot.queue.maxOutputSize": 100000
 }
 ```
 - **Type**: Number
@@ -73,7 +73,7 @@ Add configuration to your VS Code `settings.json`:
 #### Retention Period
 ```json
 {
-  "claudeLoop.queue.retentionHours": 24
+  "claudeAutopilot.queue.retentionHours": 24
 }
 ```
 - **Type**: Number
@@ -84,7 +84,7 @@ Add configuration to your VS Code `settings.json`:
 #### Auto Maintenance
 ```json
 {
-  "claudeLoop.queue.autoMaintenance": true
+  "claudeAutopilot.queue.autoMaintenance": true
 }
 ```
 - **Type**: Boolean
@@ -97,7 +97,7 @@ Add configuration to your VS Code `settings.json`:
 ### Auto Start
 ```json
 {
-  "claudeLoop.session.autoStart": false
+  "claudeAutopilot.session.autoStart": false
 }
 ```
 - **Type**: Boolean
@@ -108,7 +108,7 @@ Add configuration to your VS Code `settings.json`:
 ### Skip Permissions
 ```json
 {
-  "claudeLoop.session.skipPermissions": true
+  "claudeAutopilot.session.skipPermissions": true
 }
 ```
 - **Type**: Boolean
@@ -119,7 +119,7 @@ Add configuration to your VS Code `settings.json`:
 ### Health Check Interval
 ```json
 {
-  "claudeLoop.session.healthCheckInterval": 30000
+  "claudeAutopilot.session.healthCheckInterval": 30000
 }
 ```
 - **Type**: Number
@@ -133,7 +133,7 @@ Add configuration to your VS Code `settings.json`:
 ### Enable Sleep Prevention
 ```json
 {
-  "claudeLoop.sleepPrevention.enabled": true
+  "claudeAutopilot.sleepPrevention.enabled": true
 }
 ```
 - **Type**: Boolean
@@ -144,7 +144,7 @@ Add configuration to your VS Code `settings.json`:
 ### Sleep Prevention Method
 ```json
 {
-  "claudeLoop.sleepPrevention.method": "auto"
+  "claudeAutopilot.sleepPrevention.method": "auto"
 }
 ```
 - **Type**: String
@@ -161,7 +161,7 @@ Add configuration to your VS Code `settings.json`:
 ### Maximum History Runs
 ```json
 {
-  "claudeLoop.history.maxRuns": 20
+  "claudeAutopilot.history.maxRuns": 20
 }
 ```
 - **Type**: Number
@@ -173,7 +173,7 @@ Add configuration to your VS Code `settings.json`:
 ### Auto Save History
 ```json
 {
-  "claudeLoop.history.autoSave": true
+  "claudeAutopilot.history.autoSave": true
 }
 ```
 - **Type**: Boolean
@@ -184,7 +184,7 @@ Add configuration to your VS Code `settings.json`:
 ### Enable Logging
 ```json
 {
-  "claudeLoop.logging.enabled": false
+  "claudeAutopilot.logging.enabled": false
 }
 ```
 - **Type**: Boolean
@@ -195,7 +195,7 @@ Add configuration to your VS Code `settings.json`:
 ### Logging Level
 ```json
 {
-  "claudeLoop.logging.level": "info"
+  "claudeAutopilot.logging.level": "info"
 }
 ```
 - **Type**: String
@@ -210,12 +210,12 @@ Add configuration to your VS Code `settings.json`:
 Optimized for development and testing:
 ```json
 {
-  "claudeLoop.developmentMode": true,
-  "claudeLoop.logging.enabled": true,
-  "claudeLoop.logging.level": "debug",
-  "claudeLoop.session.autoStart": false,
-  "claudeLoop.queue.maxSize": 100,
-  "claudeLoop.history.maxRuns": 10
+  "claudeAutopilot.developmentMode": true,
+  "claudeAutopilot.logging.enabled": true,
+  "claudeAutopilot.logging.level": "debug",
+  "claudeAutopilot.session.autoStart": false,
+  "claudeAutopilot.queue.maxSize": 100,
+  "claudeAutopilot.history.maxRuns": 10
 }
 ```
 
@@ -223,14 +223,14 @@ Optimized for development and testing:
 Optimized for large-scale processing:
 ```json
 {
-  "claudeLoop.developmentMode": false,
-  "claudeLoop.logging.enabled": false,
-  "claudeLoop.session.autoStart": true,
-  "claudeLoop.session.skipPermissions": true,
-  "claudeLoop.queue.maxSize": 2000,
-  "claudeLoop.queue.autoMaintenance": true,
-  "claudeLoop.sleepPrevention.enabled": true,
-  "claudeLoop.history.maxRuns": 50
+  "claudeAutopilot.developmentMode": false,
+  "claudeAutopilot.logging.enabled": false,
+  "claudeAutopilot.session.autoStart": true,
+  "claudeAutopilot.session.skipPermissions": true,
+  "claudeAutopilot.queue.maxSize": 2000,
+  "claudeAutopilot.queue.autoMaintenance": true,
+  "claudeAutopilot.sleepPrevention.enabled": true,
+  "claudeAutopilot.history.maxRuns": 50
 }
 ```
 
@@ -238,11 +238,11 @@ Optimized for large-scale processing:
 Lightweight configuration for basic usage:
 ```json
 {
-  "claudeLoop.queue.maxSize": 50,
-  "claudeLoop.queue.retentionHours": 6,
-  "claudeLoop.history.maxRuns": 5,
-  "claudeLoop.sleepPrevention.enabled": false,
-  "claudeLoop.logging.enabled": false
+  "claudeAutopilot.queue.maxSize": 50,
+  "claudeAutopilot.queue.retentionHours": 6,
+  "claudeAutopilot.history.maxRuns": 5,
+  "claudeAutopilot.sleepPrevention.enabled": false,
+  "claudeAutopilot.logging.enabled": false
 }
 ```
 
@@ -251,21 +251,21 @@ Lightweight configuration for basic usage:
 ### CI/CD Environment
 ```json
 {
-  "claudeLoop.session.skipPermissions": true,
-  "claudeLoop.sleepPrevention.enabled": false,
-  "claudeLoop.logging.enabled": true,
-  "claudeLoop.logging.level": "info",
-  "claudeLoop.history.autoSave": false
+  "claudeAutopilot.session.skipPermissions": true,
+  "claudeAutopilot.sleepPrevention.enabled": false,
+  "claudeAutopilot.logging.enabled": true,
+  "claudeAutopilot.logging.level": "info",
+  "claudeAutopilot.history.autoSave": false
 }
 ```
 
 ### Remote Development
 ```json
 {
-  "claudeLoop.session.healthCheckInterval": 60000,
-  "claudeLoop.queue.maxMessageSize": 25000,
-  "claudeLoop.queue.maxOutputSize": 50000,
-  "claudeLoop.sleepPrevention.enabled": false
+  "claudeAutopilot.session.healthCheckInterval": 60000,
+  "claudeAutopilot.queue.maxMessageSize": 25000,
+  "claudeAutopilot.queue.maxOutputSize": 50000,
+  "claudeAutopilot.sleepPrevention.enabled": false
 }
 ```
 
@@ -275,15 +275,15 @@ Add settings to your workspace `.vscode/settings.json`:
 
 ```json
 {
-  "claudeLoop.queue.maxSize": 500,
-  "claudeLoop.session.skipPermissions": true,
-  "claudeLoop.developmentMode": true
+  "claudeAutopilot.queue.maxSize": 500,
+  "claudeAutopilot.session.skipPermissions": true,
+  "claudeAutopilot.developmentMode": true
 }
 ```
 
 ## Environment Variables
 
-ClaudeLoop also supports environment variables for certain settings:
+Claude Autopilot also supports environment variables for certain settings:
 
 ```bash
 # Enable development mode
@@ -298,7 +298,7 @@ export CLAUDE_LOOP_SLEEP_PREVENTION=false
 
 ## Configuration Validation
 
-ClaudeLoop validates all configuration values:
+Claude Autopilot validates all configuration values:
 
 ### Common Validation Errors
 - **Out of range values**: Numbers outside specified ranges
@@ -308,7 +308,7 @@ ClaudeLoop validates all configuration values:
 ### Validation Messages
 Configuration errors appear in:
 1. VS Code Problems panel
-2. ClaudeLoop output channel
+2. Claude Autopilot output channel
 3. Extension host console (development mode)
 
 ## Performance Tuning
@@ -316,26 +316,26 @@ Configuration errors appear in:
 ### For Large Queues
 ```json
 {
-  "claudeLoop.queue.maxSize": 5000,
-  "claudeLoop.queue.autoMaintenance": true,
-  "claudeLoop.session.healthCheckInterval": 60000
+  "claudeAutopilot.queue.maxSize": 5000,
+  "claudeAutopilot.queue.autoMaintenance": true,
+  "claudeAutopilot.session.healthCheckInterval": 60000
 }
 ```
 
 ### For Memory Conservation
 ```json
 {
-  "claudeLoop.queue.maxMessageSize": 25000,
-  "claudeLoop.queue.maxOutputSize": 50000,
-  "claudeLoop.history.maxRuns": 10
+  "claudeAutopilot.queue.maxMessageSize": 25000,
+  "claudeAutopilot.queue.maxOutputSize": 50000,
+  "claudeAutopilot.history.maxRuns": 10
 }
 ```
 
 ### For Network-Constrained Environments
 ```json
 {
-  "claudeLoop.session.healthCheckInterval": 120000,
-  "claudeLoop.queue.retentionHours": 6
+  "claudeAutopilot.session.healthCheckInterval": 120000,
+  "claudeAutopilot.queue.retentionHours": 6
 }
 ```
 
@@ -344,7 +344,7 @@ Configuration errors appear in:
 ### Trusted Environments Only
 ```json
 {
-  "claudeLoop.session.skipPermissions": true
+  "claudeAutopilot.session.skipPermissions": true
 }
 ```
 ⚠️ Only enable in trusted development environments
@@ -352,8 +352,8 @@ Configuration errors appear in:
 ### Sensitive Data Handling
 ```json
 {
-  "claudeLoop.logging.enabled": false,
-  "claudeLoop.history.autoSave": false
+  "claudeAutopilot.logging.enabled": false,
+  "claudeAutopilot.history.autoSave": false
 }
 ```
 Disable logging and history for sensitive projects
@@ -362,12 +362,12 @@ Disable logging and history for sensitive projects
 
 ### Reset to Defaults
 1. Open VS Code Settings
-2. Search for "ClaudeLoop"
+2. Search for "Claude Autopilot"
 3. Click the gear icon next to each setting
 4. Select "Reset Setting"
 
 ### Check Current Configuration
-Enable development mode and check the ClaudeLoop output channel for current configuration values.
+Enable development mode and check the Claude Autopilot output channel for current configuration values.
 
 ### Configuration Conflicts
 Workspace settings override user settings. Check both:

@@ -1,14 +1,14 @@
 # Quick Start Guide
 
-Get up and running with ClaudeLoop in under 5 minutes! This guide will walk you through setting up your first "set it and forget it" automated Claude Code workflow.
+Get up and running with Claude Autopilot in under 5 minutes! This guide will walk you through setting up your first "set it and forget it" automated Claude Code workflow.
 
-## 💤 The ClaudeLoop Promise
+## 💤 The Claude Autopilot Promise
 
-**Work smarter, not harder.** ClaudeLoop is designed to let you:
+**Work smarter, not harder.** Claude Autopilot is designed to let you:
 - ✅ Queue up tasks Friday evening, enjoy your weekend, return Monday to completed work
 - ✅ Start a large refactoring before dinner, come back to a transformed codebase
 - ✅ Begin code generation while kids are awake, finish playing with everything done
-- ✅ Sleep peacefully while ClaudeLoop handles hundreds of tasks automatically
+- ✅ Sleep peacefully while Claude Autopilot handles hundreds of tasks automatically
 
 ## Before You Begin
 
@@ -16,30 +16,30 @@ Ensure you have:
 - ✅ VS Code 1.74.0 or later
 - ✅ Claude Code CLI installed and accessible
 - ✅ Python 3.8 or later
-- ✅ ClaudeLoop extension installed
+- ✅ Claude Autopilot extension installed
 
 Need help with installation? See the [Installation Guide](Installation).
 
 ## Step 1: Open Your Workspace
 
 1. Open VS Code
-2. Open a folder/workspace where you want to use ClaudeLoop
+2. Open a folder/workspace where you want to use Claude Autopilot
 3. Ensure you have some files to work with (code files, documents, etc.)
 
-## Step 2: Start ClaudeLoop
+## Step 2: Start Claude Autopilot
 
 ### Method 1: Command Palette
 1. Press `Cmd/Ctrl + Shift + P` to open Command Palette
-2. Type "Claude: Start ClaudeLoop"
+2. Type "Claude: Start Claude Autopilot"
 3. Press Enter
 
 ### Method 2: Quick Access
-- Look for the ClaudeLoop icon in the VS Code sidebar
-- Click to open the ClaudeLoop panel
+- Look for the Claude Autopilot icon in the VS Code sidebar
+- Click to open the Claude Autopilot panel
 
 ## Step 3: First Dependency Check
 
-When ClaudeLoop starts, it automatically checks your dependencies:
+When Claude Autopilot starts, it automatically checks your dependencies:
 
 - 🟢 **Green checkmarks**: Everything is ready
 - 🟡 **Yellow warnings**: Minor issues (often safe to ignore)
@@ -49,7 +49,7 @@ If you see red errors, check the [Troubleshooting Guide](Troubleshooting).
 
 ## Step 4: Add Your First Message
 
-1. In the ClaudeLoop panel, click **"Add Message"**
+1. In the Claude Autopilot panel, click **"Add Message"**
 2. Enter a simple task, for example:
    ```
    Please analyze the current directory structure and create a brief summary of the main files and their purposes.
@@ -59,7 +59,7 @@ If you see red errors, check the [Troubleshooting Guide](Troubleshooting).
 ## Step 5: Start Processing
 
 1. Click the **"Start Processing"** button
-2. Watch as ClaudeLoop:
+2. Watch as Claude Autopilot:
    - Sends your message to Claude Code
    - Processes the response
    - Shows results in real-time
@@ -189,7 +189,7 @@ claude --version  # Should show version number
 
 ## Next Steps
 
-Now that you have ClaudeLoop running:
+Now that you have Claude Autopilot running:
 
 1. **Explore Configuration**: Customize settings in [Configuration Guide](Configuration)
 2. **Learn Advanced Features**: Check out [Use Cases](Use-Cases) for inspiration
@@ -200,22 +200,22 @@ Now that you have ClaudeLoop running:
 
 | Action | Command |
 |--------|---------|
-| Start ClaudeLoop | `Claude: Start ClaudeLoop` |
-| Stop ClaudeLoop | `Claude: Stop ClaudeLoop` |
+| Start Claude Autopilot | `Claude: Start Claude Autopilot` |
+| Stop Claude Autopilot | `Claude: Stop Claude Autopilot` |
 | Add Message | `Claude: Add Message to Queue` |
-| Open Settings | `Cmd/Ctrl + ,` → Search "ClaudeLoop" |
+| Open Settings | `Cmd/Ctrl + ,` → Search "Claude Autopilot" |
 
 ## Getting Help
 
 If you run into issues:
 
-1. Check the **status indicators** in the ClaudeLoop panel
+1. Check the **status indicators** in the Claude Autopilot panel
 2. Review the [Troubleshooting Guide](Troubleshooting)
 3. Enable debug logging and check for error messages
 4. Ask for help in [GitHub Discussions](https://github.com/benbasha/claudeloop/discussions)
 
 ---
 
-**Congratulations!** You've completed your first ClaudeLoop workflow. You're now ready to automate your Claude Code tasks efficiently.
+**Congratulations!** You've completed your first Claude Autopilot workflow. You're now ready to automate your Claude Code tasks efficiently.
 
 *Quick start guide last updated: July 2025*

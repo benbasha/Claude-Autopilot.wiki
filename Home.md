@@ -1,6 +1,6 @@
-# ClaudeLoop Wiki
+# Claude Autopilot Wiki
 
-Welcome to the ClaudeLoop documentation wiki! This comprehensive guide will help you master automated Claude Code task management.
+Welcome to the Claude Autopilot documentation wiki! This comprehensive guide will help you master automated Claude Code task management.
 
 ## 📖 Table of Contents
 
@@ -14,9 +14,9 @@ Welcome to the ClaudeLoop documentation wiki! This comprehensive guide will help
 ### Help & Support
 - **[Troubleshooting](Troubleshooting)** - Common issues and solutions
 
-## 🚀 What is ClaudeLoop?
+## 🚀 What is Claude Autopilot?
 
-**ClaudeLoop lets you run Claude Code while you sleep, eat, or play with your kids.** Set up your tasks, hit start, and come back to completed work.
+**Claude Autopilot lets you run Claude Code while you sleep, eat, or play with your kids.** Set up your tasks, hit start, and come back to completed work.
 
 This powerful VS Code extension automates Claude Code task management through intelligent queue processing and auto-resume functionality. It's designed for developers who want to maximize their productivity without being glued to their computer.
 
@@ -53,27 +53,27 @@ This powerful VS Code extension automates Claude Code task management through in
 
 ## 🔧 Latest Updates
 
-### Version 0.0.1-alpha
-- Initial alpha release with core automation features
-- Complete architectural refactor to modular design
-- Robust dependency checking and validation
-- Extensive configuration system
-- Cross-platform compatibility
-- Production-ready code with development features
+### Version 0.1.0
+- Complete rebrand to Claude Autopilot
+- New package name: claude-autopilot
+- Updated command IDs and configuration namespace
+- Added collaboration guidelines
+- Comprehensive documentation updates
+- Full GitHub repository migration
 
 ## 🤝 Community
 
-- **[Discussions](https://github.com/benbasha/claudeloop/discussions)** - Community discussions and Q&A
-- **[Issues](https://github.com/benbasha/claudeloop/issues)** - Bug reports and feature requests
-- **[Contributing](https://github.com/benbasha/claudeloop/blob/main/CONTRIBUTING.md)** - How to contribute
+- **[Discussions](https://github.com/benbasha/Claude-Autopilot/discussions)** - Community discussions and Q&A
+- **[Issues](https://github.com/benbasha/Claude-Autopilot/issues)** - Bug reports and feature requests
+- **[Contributing](https://github.com/benbasha/Claude-Autopilot/blob/main/CONTRIBUTING.md)** - How to contribute
 
 ## 📞 Support
 
 Need help? Check out:
 
 1. **[Troubleshooting](Troubleshooting)** for technical issues
-2. **[Discussions](https://github.com/benbasha/claudeloop/discussions)** for community support
-3. **[Issues](https://github.com/benbasha/claudeloop/issues)** for bug reports
+2. **[Discussions](https://github.com/benbasha/Claude-Autopilot/discussions)** for community support
+3. **[Issues](https://github.com/benbasha/Claude-Autopilot/issues)** for bug reports
 
 ---
 
